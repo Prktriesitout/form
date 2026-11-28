@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designation Joke Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Designation Joke Generator</h1>
+        <p>Enter your details and let AI make you laugh!</p>
+
+        <form id="userForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="text" id="designation" placeholder="Your Designation" required>
+
+            <button type="submit" id="submitBtn">
+                Submit Details
+            </button>
+        </form>
+
+        <div id="dialogueBox" class="dialogue hidden">
+            <h2>AI Says...</h2>
+            <p id="jokeText"></p>
+            <span id="jokeSource"></span>
+        </div>
+
+        <p id="statusMessage"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
